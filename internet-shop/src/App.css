@@ -1,0 +1,46 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Mono+One&display=swap');
+
+
+.NameShop{
+    display: flex;
+    font-family:'Courier New', Courier, monospace
+
+}
+.LogoSVG{
+     width: 100px;
+     height: 75px;
+     border-radius: 12px;
+     display: flex;
+     margin-left: 2%;
+}
+.Telega{
+    width:15px;
+   align-items: center;
+}
+.BuyCard{
+    width: 100px;
+    padding: 20px;
+    height:20px;
+
+}
+.ButtonCargStyle{
+    border: 2px;
+    border-color: black;
+    border-radius: 20px;
+    cursor: pointer;
+    align-items: end;
+    background-color: rgb(35, 106, 178);
+    box-shadow: 0px 4px 10px rbga(0,0,0,0.3)
+}
+.ButtonCargStyle:hover{
+    background-color: rgb(18, 18, 133);
+    box-shadow: 2px 2px 4pxSSSSSSSS;
+}
+.Heder{
+    padding: 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c9c9c9;
+    display: flex;
+}

@@ -1,0 +1,34 @@
+.Menu {
+    padding: 15px 40px;
+    display: flex;
+    justify-content: flex-start; 
+    gap: 15px; 
+    align-items: center;
+    background-color: #c9c9c9; 
+    
+    overflow-x: auto; 
+}
+
+.Menu::-webkit-scrollbar {
+    display: none;
+}
+
+
+.Menu button {
+    padding: 10px 20px; 
+    border: 2px solid #0d5196; 
+    border-radius: 20px; 
+    background-color: white; 
+    color: #0d5196; 
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease; 
+    white-space: nowrap;
+}
+
+.Menu button:hover {
+    background-color: #0d5196; 
+    color: white; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); 
+}
